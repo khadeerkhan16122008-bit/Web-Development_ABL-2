@@ -1,0 +1,399 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: black;
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+    color: navy;
+}
+
+a {
+    text-decoration: none;
+    color: navy;
+}
+
+a:hover {
+    color: coral;
+    text-decoration: underline;
+}
+
+a:focus {
+    outline: 2px dashed orange;
+}
+
+a:active {
+    color: darkgreen;
+}
+
+hr {
+    border: none;
+    border-top: 2px solid lightgray;
+    margin: 20px 0;
+}
+
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: navy;
+    padding: 15px 30px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: orange;
+}
+
+.navbar ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.navbar ul li {
+    margin-left: 20px;
+}
+
+.navbar ul li a {
+    color: white;
+    font-weight: bold;
+    padding: 5px 8px;
+}
+
+.navbar ul li a:hover {
+    background-color: skyblue;
+    color: navy;
+    border-radius: 5px;
+}
+
+.hero {
+    background-image: url("https://commons.wikimedia.org/wiki/Special:FilePath/Kullu_Valley,_Beas_River_near_Manali,_India.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: black;
+    opacity: 0.45;
+}
+
+.hero-text {
+    position: relative;
+    z-index: 2;
+    color: white;
+    max-width: 700px;
+    padding: 20px;
+}
+
+.hero-text h1 {
+    color: white;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero-text p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+.btn-main {
+    display: inline-block;
+    background-color: orange;
+    color: black;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-main:hover {
+    background-color: coral;
+    color: white;
+}
+
+.btn-small {
+    display: inline-block;
+    background-color: skyblue;
+    color: navy;
+    padding: 6px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.btn-small:hover {
+    background-color: navy;
+    color: white;
+}
+
+section {
+    padding: 50px 30px;
+}
+
+#about, #tips {
+    background-color: lightblue;
+}
+
+.about-section h2, .destinations-section h2, .packages-section h2, .gallery-section h2, .tips-section h2, .contact-section h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    max-width: 800px;
+    margin: 0 auto 15px auto;
+}
+
+.card-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid lightgray;
+    border-radius: 10px;
+    width: 280px;
+    overflow: hidden;
+    text-align: center;
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.card h3 {
+    margin: 10px 0 5px 0;
+}
+
+.card p {
+    padding: 0 10px;
+    font-size: 15px;
+}
+
+.packages-section {
+    background-color: white;
+}
+
+.package-table {
+    width: 100%;
+    max-width: 900px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.package-table th, .package-table td {
+    border: 1px solid lightgray;
+    padding: 12px;
+    text-align: center;
+}
+
+.package-table th {
+    background-color: navy;
+    color: white;
+}
+
+.package-table tr:nth-child(even) {
+    background-color: lightblue;
+}
+
+.package-table tr:hover {
+    background-color: skyblue;
+}
+
+.gallery-section {
+    background-color: lightgray;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 3px solid white;
+}
+
+.tips-section ul, .tips-section ol {
+    margin: 10px 0 20px 30px;
+}
+
+.tips-section dl {
+    margin-left: 20px;
+}
+
+.tips-section dt {
+    font-weight: bold;
+    color: darkgreen;
+    margin-top: 8px;
+}
+
+.contact-section {
+    background-color: white;
+}
+
+.contact-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+    justify-content: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-width: 450px;
+    background-color: lightblue;
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.contact-form label {
+    margin-top: 12px;
+    font-weight: bold;
+    color: navy;
+}
+
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form select,
+.contact-form textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid navy;
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid orange;
+    background-color: white;
+}
+
+.radio-group, .checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 8px;
+}
+
+.radio-group label, .checkbox-group label {
+    margin-top: 0;
+    font-weight: normal;
+    color: black;
+}
+
+.contact-form input[type="submit"] {
+    margin-top: 20px;
+    width: 150px;
+    align-self: center;
+}
+
+.contact-info {
+    max-width: 400px;
+}
+
+.contact-info h3 {
+    margin-bottom: 15px;
+}
+
+.contact-info p {
+    margin-bottom: 10px;
+}
+
+.main-footer {
+    background-color: navy;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer-links a {
+    color: lightblue;
+    margin: 0 5px;
+}
+
+.footer-links a:hover {
+    color: orange;
+}
+
+@media (max-width: 768px) {
+    .main-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .navbar ul {
+        justify-content: center;
+        margin-top: 10px;
+    }
+
+    .navbar ul li {
+        margin: 5px 10px;
+    }
+
+    .hero-text h1 {
+        font-size: 28px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
